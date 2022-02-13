@@ -1,3 +1,4 @@
+import utils.session
 from cassandra_logger import Logger
 
 
